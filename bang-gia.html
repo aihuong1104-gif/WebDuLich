@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trang chủ - Minh</title>
+  <link rel="stylesheet" href="styles/layout.css">
+  <style>
+    .table-box { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+    caption { font-size: 20px; font-weight: bold; color: #0b6e8a; padding: 10px; }
+    th, td { border: 1px solid #9ccbd6; padding: 10px; text-align: center; }
+    th { background: #0b6e8a; color: #fff; }
+    tbody tr:nth-child(even) { background: #e8f6f9; }
+    tbody tr:hover { background: #ffedc2; }
+    tfoot td { background: #fff4d6; font-style: italic; }
+  </style>
+</head>
+<body>
+<div class="wrapper">
+  <header>
+    <h1>Du Lịch Việt</h1>
+    <p>Khám phá vẻ đẹp đất nước hình chữ S</p>
+  </header>
+  <nav><ul><li><a href="index.html">Trang chủ</a></li><li><a href="gioi-thieu.html">Giới thiệu</a></li><li><a href="diem-den.html">Điểm đến</a></li><li><a href="bang-gia.html" class="active">Bảng giá tour</a></li><li><a href="dat-tour.html">Đặt tour</a></li></ul></nav>
+  <div class="container">
+    <main>
+      <h2>Bảng giá tour tham khảo</h2>
+      <p>Giá dưới đây là số liệu minh họa cho bài tập, tính cho một khách.</p>
+      <div class="table-box"><table>
+        <caption>DANH SÁCH TOUR</caption>
+        <thead><tr><th>STT</th><th>Điểm đến</th><th>Thời gian</th><th>Phương tiện</th><th>Giá (VNĐ)</th></tr></thead>
+        <tbody><tr><td>1</td><td>Hạ Long</td><td>2 ngày 1 đêm</td><td>Ô tô, du thuyền</td><td>2.500.000</td></tr><tr><td>2</td><td>Sa Pa</td><td>3 ngày 2 đêm</td><td>Xe giường nằm</td><td>2.900.000</td></tr><tr><td>3</td><td>Đà Nẵng - Hội An</td><td>4 ngày 3 đêm</td><td>Máy bay</td><td>5.800.000</td></tr><tr><td>4</td><td>Đà Lạt</td><td>3 ngày 2 đêm</td><td>Xe giường nằm</td><td>2.700.000</td></tr><tr><td>5</td><td>Phú Quốc</td><td>3 ngày 2 đêm</td><td>Máy bay</td><td>5.200.000</td></tr></tbody>
+        <tfoot><tr><td colspan="5">Liên hệ để được tư vấn lịch trình phù hợp</td></tr></tfoot>
+      </table></div>
+    </main>
+    <aside>
+      <h3>Liên kết hữu ích</h3>
+      <ul>
+        <li><a href="https://vietnam.travel" target="_blank" rel="noopener">Du lịch Việt Nam</a></li>
+        <li><a href="https://www.vietnamairlines.com" target="_blank" rel="noopener">Vietnam Airlines</a></li>
+        <li><a href="https://vi.wikipedia.org/wiki/Du_l%E1%BB%8Bch_Vi%E1%BB%87t_Nam" target="_blank" rel="noopener">Wikipedia</a></li>
+        <li><a href="https://www.google.com/maps" target="_blank" rel="noopener">Google Maps</a></li>
+      </ul>
+      <h3>Mẹo du lịch</h3>
+      <p>Hãy xem dự báo thời tiết và đặt vé sớm trước mỗi chuyến đi.</p>
+    </aside>
+  </div>
+  <footer>&copy; 2026 Du Lịch Việt | Sinh viên thực hiện: [Đoàn Nhật Minh - T25CNTT1]</footer>
+</div>
+</body>
+</html>

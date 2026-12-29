@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trang chủ - Minh</title>
+  <link rel="stylesheet" href="styles/layout.css">
+  <style>
+    form { max-width: 600px; margin: auto; padding: 20px; background: #f1fafb; border: 3px double #0b6e8a; border-radius: 12px; }
+    fieldset { border: 1px solid #0b6e8a; border-radius: 8px; margin-bottom: 15px; padding: 12px; min-width: 0; }
+    legend { color: #c2500f; font-weight: bold; padding: 0 8px; }
+    label, .title { display: block; margin: 10px 0 5px; font-weight: bold; text-align: left; }
+    label.inline { display: inline-block; margin-right: 18px; font-weight: normal; }
+    input:not([type=radio]):not([type=checkbox]), select, textarea { width: 100%; padding: 8px; border: 1px solid #8bb8c2; border-radius: 5px; font: inherit; }
+    input:focus, select:focus, textarea:focus { outline: 2px solid #f29f3d; }
+    .buttons { text-align: center; }
+    button { padding: 10px 25px; border: 0; border-radius: 5px; background: #0b6e8a; color: #fff; font: inherit; cursor: pointer; }
+    button[type=reset] { background: #c2500f; }
+    button:hover { opacity: .85; }
+  </style>
+</head>
+<body>
+<div class="wrapper">
+  <header>
+    <h1>Du Lịch Việt</h1>
+    <p>Khám phá vẻ đẹp đất nước hình chữ S</p>
+  </header>
+  <nav><ul><li><a href="index.html">Trang chủ</a></li><li><a href="gioi-thieu.html">Giới thiệu</a></li><li><a href="diem-den.html">Điểm đến</a></li><li><a href="bang-gia.html">Bảng giá tour</a></li><li><a href="dat-tour.html" class="active">Đặt tour</a></li></ul></nav>
+  <div class="container">
+    <main>
+      <h2>Đăng ký đặt tour</h2>
+      <p>Đây là biểu mẫu minh họa, thông tin không được gửi đến máy chủ.</p>
+      <form action="#" method="get" onsubmit="alert('Đăng ký thành công (minh họa)!'); return false;">
+        <fieldset>
+          <legend>Thông tin khách hàng</legend>
+          <label for="ten">Họ và tên:</label>
+          <input type="text" id="ten" placeholder="Nhập họ tên" required>
+          <label for="email">Email:</label>
+          <input type="email" id="email" placeholder="ten@example.com" required>
+          <label for="mk">Mật khẩu:</label>
+          <input type="password" id="mk" minlength="6" placeholder="Ít nhất 6 ký tự" required>
+          <p class="title">Giới tính:</p>
+          <label class="inline"><input type="radio" name="gt" checked> Nam</label>
+          <label class="inline"><input type="radio" name="gt"> Nữ</label>
+        </fieldset>
+        <fieldset>
+          <legend>Thông tin chuyến đi</legend>
+          <label for="noi">Điểm đến (combobox):</label>
+          <select id="noi">
+            <option>Hạ Long</option><option>Sa Pa</option><option>Đà Nẵng - Hội An</option><option>Đà Lạt</option><option>Phú Quốc</option>
+          </select>
+          <label for="dv">Dịch vụ thêm (listbox, giữ Ctrl để chọn nhiều):</label>
+          <select id="dv" size="4" multiple>
+            <option>Xe đón sân bay</option><option>Hướng dẫn viên riêng</option><option>Bảo hiểm du lịch</option><option>Phòng đơn</option>
+          </select>
+          <label for="ngay">Ngày khởi hành:</label>
+          <input type="date" id="ngay">
+          <p class="title">Sở thích:</p>
+          <label class="inline"><input type="checkbox"> Biển</label>
+          <label class="inline"><input type="checkbox"> Leo núi</label>
+          <label class="inline"><input type="checkbox"> Ẩm thực</label>
+          <label for="gc">Ghi chú:</label>
+          <textarea id="gc" rows="4" placeholder="Yêu cầu của bạn..."></textarea>
+        </fieldset>
+        <div class="buttons"><button type="submit">Đặt tour</button> <button type="reset">Nhập lại</button></div>
+      </form>
+    </main>
+    <aside>
+      <h3>Liên kết hữu ích</h3>
+      <ul>
+        <li><a href="https://vietnam.travel" target="_blank" rel="noopener">Du lịch Việt Nam</a></li>
+        <li><a href="https://www.vietnamairlines.com" target="_blank" rel="noopener">Vietnam Airlines</a></li>
+        <li><a href="https://vi.wikipedia.org/wiki/Du_l%E1%BB%8Bch_Vi%E1%BB%87t_Nam" target="_blank" rel="noopener">Wikipedia</a></li>
+        <li><a href="https://www.google.com/maps" target="_blank" rel="noopener">Google Maps</a></li>
+      </ul>
+      <h3>Mẹo du lịch</h3>
+      <p>Hãy xem dự báo thời tiết và đặt vé sớm trước mỗi chuyến đi.</p>
+    </aside>
+  </div>
+  <footer>&copy; 2026 Du Lịch Việt | Sinh viên thực hiện: [Đoàn Nhật Minh - T25CNTT1]</footer>
+</div>
+</body>
+</html>
